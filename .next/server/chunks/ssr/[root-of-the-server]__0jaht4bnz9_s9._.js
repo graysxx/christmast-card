@@ -1,0 +1,7 @@
+module.exports=[(()=>{"use strict";return[62925,a=>{var b=a.i(7997);let c="Jeny",d={name:c,title:`Merry Christmas, ${c}`,intro:"Ada kado kecil buat kamu.",button:"Buka kadonya",continueButton:"Lanjut baca kartunya",tipTitle:"Hadiah",viewGiftButton:"Lihat hadiahmu",heading:"Selamat Natal!",spinButton:"Spin Hadiah",winTitle:"Hadiah untukmu!",winButton:"Simpan hadiah",message:`Merry Christmas, ${c}. Thank you for all the things you do, I may not say it all the time, but I really do appreciate you.
+
+ Semoga tahun ini dan tahun-tahun berikutnya selalu punya banyak alasan buat kamu tersenyum, ketawa, dan bahagia.
+
+ Wishing you lots of happiness and good things ahead. Merry Christmas and Happy New Year, ${c}!`,from:'"BNB"'},e={title:`Merry Christmas, ${d.name}`,description:d.intro};a.s(["default",0,function({children:a}){return(0,b.jsx)("html",{lang:"id",children:(0,b.jsx)("body",{children:a})})},"metadata",0,e,"viewport",0,{width:"device-width",initialScale:1,viewportFit:"cover"}],62925)},24951,(a,b,c)=>{b.exports=a.r(18622)},7997,(a,b,c)=>{b.exports=a.r(24951).vendored["react-rsc"].ReactJsxRuntime}]})(),18622,(a,b,c)=>{b.exports=a.x("next/dist/compiled/next-server/app-page-turbo.runtime.prod.js",()=>require("next/dist/compiled/next-server/app-page-turbo.runtime.prod.js"))},19325,function(a){a.n(a.i(62925))}];
+
+//# sourceMappingURL=%5Broot-of-the-server%5D__0jaht4bnz9_s9._.js.map

@@ -1,0 +1,1177 @@
+(()=>{"use strict";module.exports=["[project]/components/CardModal.jsx [app-ssr] (ecmascript)",((__turbopack_context__) => {
+
+
+__turbopack_context__.s([
+    "default",
+    ()=>CardModal
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react-jsx-dev-runtime.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$data$2f$card$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/data/card.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$TypedMessage$2e$jsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/components/TypedMessage.jsx [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$SpinWheel$2e$jsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/components/SpinWheel.jsx [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$sendLog$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/components/sendLog.js [app-ssr] (ecmascript)");
+;
+;
+;
+;
+;
+;
+function Heading({ text }) {
+    const i = text.toLowerCase().indexOf("s");
+    if (i < 0) return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
+        children: text
+    }, void 0, false, {
+        fileName: "[project]/components/CardModal.jsx",
+        lineNumber: 9,
+        columnNumber: 21
+    }, this);
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
+        "aria-label": text,
+        children: [
+            text.slice(0, i),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                className: "hat-letter",
+                children: [
+                    text[i],
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
+                        src: "/assets/topi.png",
+                        alt: ""
+                    }, void 0, false, {
+                        fileName: "[project]/components/CardModal.jsx",
+                        lineNumber: 15,
+                        columnNumber: 9
+                    }, this)
+                ]
+            }, void 0, true, {
+                fileName: "[project]/components/CardModal.jsx",
+                lineNumber: 13,
+                columnNumber: 7
+            }, this),
+            text.slice(i + 1)
+        ]
+    }, void 0, true, {
+        fileName: "[project]/components/CardModal.jsx",
+        lineNumber: 11,
+        columnNumber: 5
+    }, this);
+}
+function CardModal({ show, onClose, onPick, onWin }) {
+    const ref = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRef"])(null);
+    const touchX = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRef"])(0);
+    const busy = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRef"])(false); // true selama wheel berputar
+    const [slide, setSlide] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"])(0);
+    const [typed, setTyped] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"])(false);
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useEffect"])(()=>{
+        const dialog = ref.current;
+        if (show && !dialog.open) {
+            setSlide(0);
+            dialog.showModal();
+            (0, __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$sendLog$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["sendLog"])("opened");
+        }
+        if (!show && dialog.open) dialog.close();
+    }, [
+        show
+    ]);
+    function swipe(e) {
+        const dx = e.changedTouches[0].clientX - touchX.current;
+        if (typed && !busy.current && Math.abs(dx) > 50) setSlide(dx < 0 ? 1 : 0);
+    }
+    // klik di luar kartu = tutup
+    function outside(e) {
+        if (e.target !== ref.current || busy.current) return;
+        const r = ref.current.getBoundingClientRect();
+        const inside = e.clientX >= r.left && e.clientX <= r.right && e.clientY >= r.top && e.clientY <= r.bottom;
+        if (!inside) onClose();
+    }
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("dialog", {
+        ref: ref,
+        className: "card",
+        onClose: onClose,
+        onClick: outside,
+        onCancel: (e)=>busy.current && e.preventDefault(),
+        children: show && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Fragment"], {
+            children: [
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                    className: "lights",
+                    "aria-hidden": "true",
+                    children: Array.from({
+                        length: 11
+                    }, (_, i)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("i", {}, i, false, {
+                            fileName: "[project]/components/CardModal.jsx",
+                            lineNumber: 64,
+                            columnNumber: 51
+                        }, this))
+                }, void 0, false, {
+                    fileName: "[project]/components/CardModal.jsx",
+                    lineNumber: 63,
+                    columnNumber: 11
+                }, this),
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
+                    className: "corner left",
+                    src: "/assets/bola.png",
+                    alt: ""
+                }, void 0, false, {
+                    fileName: "[project]/components/CardModal.jsx",
+                    lineNumber: 66,
+                    columnNumber: 11
+                }, this),
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
+                    className: "corner right",
+                    src: "/assets/bola.png",
+                    alt: ""
+                }, void 0, false, {
+                    fileName: "[project]/components/CardModal.jsx",
+                    lineNumber: 67,
+                    columnNumber: 11
+                }, this),
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(Heading, {
+                    text: __TURBOPACK__imported__module__$5b$project$5d2f$data$2f$card$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["card"].heading
+                }, void 0, false, {
+                    fileName: "[project]/components/CardModal.jsx",
+                    lineNumber: 69,
+                    columnNumber: 11
+                }, this),
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                    className: "viewport",
+                    onTouchStart: (e)=>touchX.current = e.touches[0].clientX,
+                    onTouchEnd: swipe,
+                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                        className: "track",
+                        style: {
+                            transform: `translateX(-${slide * 100}%)`
+                        },
+                        children: [
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
+                                className: "slide",
+                                inert: slide !== 0,
+                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$TypedMessage$2e$jsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
+                                    text: __TURBOPACK__imported__module__$5b$project$5d2f$data$2f$card$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["card"].message,
+                                    instant: typed,
+                                    onDone: ()=>setTyped(true)
+                                }, void 0, false, {
+                                    fileName: "[project]/components/CardModal.jsx",
+                                    lineNumber: 78,
+                                    columnNumber: 17
+                                }, this)
+                            }, void 0, false, {
+                                fileName: "[project]/components/CardModal.jsx",
+                                lineNumber: 77,
+                                columnNumber: 15
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
+                                className: "slide",
+                                inert: slide !== 1,
+                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$SpinWheel$2e$jsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
+                                    onPick: (g)=>{
+                                        busy.current = true;
+                                        onPick(g);
+                                    },
+                                    onWin: (g)=>{
+                                        busy.current = false;
+                                        onWin(g);
+                                    }
+                                }, void 0, false, {
+                                    fileName: "[project]/components/CardModal.jsx",
+                                    lineNumber: 81,
+                                    columnNumber: 17
+                                }, this)
+                            }, void 0, false, {
+                                fileName: "[project]/components/CardModal.jsx",
+                                lineNumber: 80,
+                                columnNumber: 15
+                            }, this)
+                        ]
+                    }, void 0, true, {
+                        fileName: "[project]/components/CardModal.jsx",
+                        lineNumber: 76,
+                        columnNumber: 13
+                    }, this)
+                }, void 0, false, {
+                    fileName: "[project]/components/CardModal.jsx",
+                    lineNumber: 71,
+                    columnNumber: 11
+                }, this),
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                    className: "cta",
+                    children: typed && slide === 0 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                        className: "neu-btn pop",
+                        onClick: ()=>setSlide(1),
+                        children: __TURBOPACK__imported__module__$5b$project$5d2f$data$2f$card$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["card"].spinButton
+                    }, void 0, false, {
+                        fileName: "[project]/components/CardModal.jsx",
+                        lineNumber: 91,
+                        columnNumber: 15
+                    }, this)
+                }, void 0, false, {
+                    fileName: "[project]/components/CardModal.jsx",
+                    lineNumber: 89,
+                    columnNumber: 11
+                }, this)
+            ]
+        }, void 0, true, {
+            fileName: "[project]/components/CardModal.jsx",
+            lineNumber: 62,
+            columnNumber: 9
+        }, this)
+    }, void 0, false, {
+        fileName: "[project]/components/CardModal.jsx",
+        lineNumber: 54,
+        columnNumber: 5
+    }, this);
+}
+}),"[project]/components/ChristmasScene.jsx [app-ssr] (ecmascript)",((__turbopack_context__) => {
+
+
+__turbopack_context__.s([
+    "default",
+    ()=>ChristmasScene
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react-jsx-dev-runtime.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$Snow$2e$jsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/components/Snow.jsx [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$GiftBox$2e$jsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/components/GiftBox.jsx [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$CardModal$2e$jsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/components/CardModal.jsx [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$GiftPopup$2e$jsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/components/GiftPopup.jsx [app-ssr] (ecmascript)");
+(()=>{
+    const e = new Error("Cannot find module './giftStore'");
+    e.code = 'MODULE_NOT_FOUND';
+    throw e;
+})();
+var __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$sound$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/components/sound.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$data$2f$card$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/data/card.js [app-ssr] (ecmascript)");
+"use client";
+;
+;
+;
+;
+;
+;
+;
+;
+;
+const decor = [
+    [
+        "topi",
+        "topi"
+    ],
+    [
+        "bola",
+        "bola"
+    ],
+    [
+        "salju",
+        "manusia-salju"
+    ],
+    [
+        "tongkat",
+        "tongkat"
+    ],
+    [
+        "tongkat-jauh",
+        "tongkat"
+    ],
+    [
+        "kantung",
+        "kantung-kado"
+    ]
+];
+function ChristmasScene() {
+    const [open, setOpen] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"])(false);
+    const [burst, setBurst] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"])(false);
+    const [showCard, setShowCard] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"])(false);
+    const [showGift, setShowGift] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"])(false);
+    const [gift, setGift] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"])(null);
+    const timer = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRef"])(null);
+    // hadiah tersimpan: kado langsung tampil terbuka
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useEffect"])(()=>{
+        const saved = loadGift();
+        if (saved) {
+            setGift(saved);
+            setOpen(true);
+        }
+        return ()=>clearTimeout(timer.current);
+    }, []);
+    function openGift() {
+        (0, __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$sound$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["unlock"])();
+        if (gift) return setShowGift(true); // sudah dapat hadiah: hanya popup hadiah
+        if (open) return setShowCard(true);
+        setOpen(true);
+        setBurst(true);
+        timer.current = setTimeout(()=>setShowCard(true), 1100);
+    }
+    function closeAll() {
+        setShowGift(false);
+        setShowCard(false);
+    }
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("main", {
+        className: "stage",
+        children: [
+            decor.map(([cls, file])=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                    className: `decor ${cls}`,
+                    "aria-hidden": "true",
+                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
+                        src: `/assets/${file}.png`,
+                        alt: ""
+                    }, void 0, false, {
+                        fileName: "[project]/components/ChristmasScene.jsx",
+                        lineNumber: 56,
+                        columnNumber: 11
+                    }, this)
+                }, cls, false, {
+                    fileName: "[project]/components/ChristmasScene.jsx",
+                    lineNumber: 55,
+                    columnNumber: 9
+                }, this)),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
+                className: "hero",
+                children: [
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("h1", {
+                        children: __TURBOPACK__imported__module__$5b$project$5d2f$data$2f$card$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["card"].title
+                    }, void 0, false, {
+                        fileName: "[project]/components/ChristmasScene.jsx",
+                        lineNumber: 61,
+                        columnNumber: 9
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                        className: gift ? "status" : "",
+                        children: gift ? __TURBOPACK__imported__module__$5b$project$5d2f$data$2f$card$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["card"].openedText : __TURBOPACK__imported__module__$5b$project$5d2f$data$2f$card$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["card"].intro
+                    }, void 0, false, {
+                        fileName: "[project]/components/ChristmasScene.jsx",
+                        lineNumber: 62,
+                        columnNumber: 9
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                        className: "neu-btn",
+                        onClick: openGift,
+                        children: gift ? __TURBOPACK__imported__module__$5b$project$5d2f$data$2f$card$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["card"].viewGiftButton : open ? __TURBOPACK__imported__module__$5b$project$5d2f$data$2f$card$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["card"].continueButton : __TURBOPACK__imported__module__$5b$project$5d2f$data$2f$card$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["card"].button
+                    }, void 0, false, {
+                        fileName: "[project]/components/ChristmasScene.jsx",
+                        lineNumber: 63,
+                        columnNumber: 9
+                    }, this)
+                ]
+            }, void 0, true, {
+                fileName: "[project]/components/ChristmasScene.jsx",
+                lineNumber: 60,
+                columnNumber: 7
+            }, this),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$GiftBox$2e$jsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
+                open: open,
+                burst: burst,
+                done: !!gift,
+                onOpen: openGift
+            }, void 0, false, {
+                fileName: "[project]/components/ChristmasScene.jsx",
+                lineNumber: 68,
+                columnNumber: 7
+            }, this),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$Snow$2e$jsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {}, void 0, false, {
+                fileName: "[project]/components/ChristmasScene.jsx",
+                lineNumber: 69,
+                columnNumber: 7
+            }, this),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$CardModal$2e$jsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
+                show: showCard,
+                onClose: ()=>setShowCard(false),
+                onPick: setGift,
+                onWin: ()=>setShowGift(true)
+            }, void 0, false, {
+                fileName: "[project]/components/ChristmasScene.jsx",
+                lineNumber: 70,
+                columnNumber: 7
+            }, this),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$GiftPopup$2e$jsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
+                gift: gift,
+                show: showGift,
+                onClose: closeAll
+            }, void 0, false, {
+                fileName: "[project]/components/ChristmasScene.jsx",
+                lineNumber: 76,
+                columnNumber: 7
+            }, this)
+        ]
+    }, void 0, true, {
+        fileName: "[project]/components/ChristmasScene.jsx",
+        lineNumber: 53,
+        columnNumber: 5
+    }, this);
+}
+}),"[project]/components/GiftBox.jsx [app-ssr] (ecmascript)",((__turbopack_context__) => {
+
+
+__turbopack_context__.s([
+    "default",
+    ()=>GiftBox
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react-jsx-dev-runtime.js [app-ssr] (ecmascript)");
+;
+const confettiColors = [
+    "#d21f26",
+    "#f2c51d",
+    "#17a317",
+    "#ffffff"
+];
+const sparkColors = [
+    "#f2c51d",
+    "#e8353c",
+    "#2fbf4a"
+];
+// [left %, top %, skala]
+const sparks = [
+    [
+        8,
+        30,
+        1
+    ],
+    [
+        18,
+        8,
+        0.7
+    ],
+    [
+        44,
+        2,
+        1.1
+    ],
+    [
+        75,
+        6,
+        0.8
+    ],
+    [
+        93,
+        28,
+        1
+    ],
+    [
+        96,
+        60,
+        0.7
+    ],
+    [
+        84,
+        88,
+        1
+    ],
+    [
+        50,
+        96,
+        0.8
+    ],
+    [
+        16,
+        86,
+        1.1
+    ],
+    [
+        3,
+        60,
+        0.7
+    ],
+    [
+        32,
+        40,
+        0.6
+    ],
+    [
+        66,
+        34,
+        0.6
+    ]
+];
+function GiftBox({ open, burst, done, onOpen }) {
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+        className: `gift ${open ? "is-open" : ""}`,
+        onClick: onOpen,
+        "aria-label": done ? "Lihat hadiah" : "Buka kado",
+        children: [
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                className: "gift-float",
+                children: [
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                        className: "gift-inside"
+                    }, void 0, false, {
+                        fileName: "[project]/components/GiftBox.jsx",
+                        lineNumber: 17,
+                        columnNumber: 9
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
+                        className: "gift-base",
+                        src: "/assets/kado.png",
+                        alt: ""
+                    }, void 0, false, {
+                        fileName: "[project]/components/GiftBox.jsx",
+                        lineNumber: 18,
+                        columnNumber: 9
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                        className: "gift-glow"
+                    }, void 0, false, {
+                        fileName: "[project]/components/GiftBox.jsx",
+                        lineNumber: 19,
+                        columnNumber: 9
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
+                        className: "gift-lid",
+                        src: "/assets/kado.png",
+                        alt: ""
+                    }, void 0, false, {
+                        fileName: "[project]/components/GiftBox.jsx",
+                        lineNumber: 20,
+                        columnNumber: 9
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                        className: "sparkles",
+                        "aria-hidden": "true",
+                        children: sparks.map(([x, y, s], i)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("i", {
+                                style: {
+                                    left: `${x}%`,
+                                    top: `${y}%`,
+                                    "--s": s,
+                                    "--d": `${i * 0.23 % 1.4}s`,
+                                    background: sparkColors[i % 3]
+                                }
+                            }, i, false, {
+                                fileName: "[project]/components/GiftBox.jsx",
+                                lineNumber: 23,
+                                columnNumber: 13
+                            }, this))
+                    }, void 0, false, {
+                        fileName: "[project]/components/GiftBox.jsx",
+                        lineNumber: 21,
+                        columnNumber: 9
+                    }, this)
+                ]
+            }, void 0, true, {
+                fileName: "[project]/components/GiftBox.jsx",
+                lineNumber: 16,
+                columnNumber: 7
+            }, this),
+            burst && open && Array.from({
+                length: 36
+            }, (_, i)=>{
+                const angle = i / 36 * Math.PI * 2;
+                const dist = 14 + i % 5 * 5;
+                return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("i", {
+                    className: "confetti",
+                    style: {
+                        "--x": `${Math.cos(angle) * dist}vmin`,
+                        "--y": `${Math.sin(angle) * dist - 12}vmin`,
+                        background: confettiColors[i % 4],
+                        animationDelay: `${i % 4 * 60}ms`
+                    }
+                }, i, false, {
+                    fileName: "[project]/components/GiftBox.jsx",
+                    lineNumber: 43,
+                    columnNumber: 13
+                }, this);
+            })
+        ]
+    }, void 0, true, {
+        fileName: "[project]/components/GiftBox.jsx",
+        lineNumber: 11,
+        columnNumber: 5
+    }, this);
+}
+}),"[project]/components/GiftPopup.jsx [app-ssr] (ecmascript)",((__turbopack_context__) => {
+
+
+__turbopack_context__.s([
+    "default",
+    ()=>GiftPopup
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react-jsx-dev-runtime.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$data$2f$card$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/data/card.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$sound$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/components/sound.js [app-ssr] (ecmascript)");
+;
+;
+;
+;
+const colors = [
+    "#c4161c",
+    "#14803a",
+    "#f2c51d"
+];
+function GiftPopup({ gift, show, onClose }) {
+    const ref = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRef"])(null);
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useEffect"])(()=>{
+        const d = ref.current;
+        if (show && gift && !d.open) {
+            d.showModal();
+            (0, __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$sound$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["chime"])();
+        }
+        if (!show && d.open) d.close();
+    }, [
+        show,
+        gift
+    ]);
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("dialog", {
+        ref: ref,
+        className: "win",
+        onClose: onClose,
+        children: show && gift && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Fragment"], {
+            children: [
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                    className: "rays",
+                    "aria-hidden": "true"
+                }, void 0, false, {
+                    fileName: "[project]/components/GiftPopup.jsx",
+                    lineNumber: 23,
+                    columnNumber: 11
+                }, this),
+                Array.from({
+                    length: 30
+                }, (_, i)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("i", {
+                        className: "rain",
+                        style: {
+                            left: `${i * 37 % 100}%`,
+                            background: colors[i % 3],
+                            animationDelay: `${i % 10 * 0.2}s`
+                        }
+                    }, i, false, {
+                        fileName: "[project]/components/GiftPopup.jsx",
+                        lineNumber: 25,
+                        columnNumber: 13
+                    }, this)),
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
+                    src: gift.image,
+                    alt: gift.name
+                }, void 0, false, {
+                    fileName: "[project]/components/GiftPopup.jsx",
+                    lineNumber: 35,
+                    columnNumber: 11
+                }, this),
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
+                    children: __TURBOPACK__imported__module__$5b$project$5d2f$data$2f$card$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["card"].winTitle
+                }, void 0, false, {
+                    fileName: "[project]/components/GiftPopup.jsx",
+                    lineNumber: 36,
+                    columnNumber: 11
+                }, this),
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                    children: gift.name
+                }, void 0, false, {
+                    fileName: "[project]/components/GiftPopup.jsx",
+                    lineNumber: 37,
+                    columnNumber: 11
+                }, this),
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                    className: "neu-btn",
+                    onClick: ()=>ref.current.close(),
+                    children: __TURBOPACK__imported__module__$5b$project$5d2f$data$2f$card$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["card"].winButton
+                }, void 0, false, {
+                    fileName: "[project]/components/GiftPopup.jsx",
+                    lineNumber: 38,
+                    columnNumber: 11
+                }, this)
+            ]
+        }, void 0, true, {
+            fileName: "[project]/components/GiftPopup.jsx",
+            lineNumber: 22,
+            columnNumber: 9
+        }, this)
+    }, void 0, false, {
+        fileName: "[project]/components/GiftPopup.jsx",
+        lineNumber: 20,
+        columnNumber: 5
+    }, this);
+}
+}),"[project]/components/Snow.jsx [app-ssr] (ecmascript)",((__turbopack_context__) => {
+
+
+__turbopack_context__.s([
+    "default",
+    ()=>Snow
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react-jsx-dev-runtime.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)");
+"use client";
+;
+;
+function Snow() {
+    const ref = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRef"])(null);
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useEffect"])(()=>{
+        if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+        const canvas = ref.current;
+        const ctx = canvas.getContext("2d");
+        let w, h, flakes, frame;
+        let last = performance.now();
+        const make = ()=>({
+                x: Math.random() * w,
+                y: Math.random() * h,
+                r: 1.5 + Math.random() * 3,
+                v: 25 + Math.random() * 50,
+                p: Math.random() * Math.PI * 2
+            });
+        function resize() {
+            const dpr = Math.min(window.devicePixelRatio || 1, 2);
+            w = canvas.clientWidth;
+            h = canvas.clientHeight;
+            canvas.width = w * dpr;
+            canvas.height = h * dpr;
+            ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+            flakes = Array.from({
+                length: Math.min(180, Math.round(w * h / 8000))
+            }, make);
+        }
+        function draw(now) {
+            const dt = Math.min((now - last) / 1000, 0.05);
+            last = now;
+            ctx.clearRect(0, 0, w, h);
+            ctx.fillStyle = "rgba(255,255,255,.95)";
+            ctx.strokeStyle = "rgba(216, 216, 216, 0.55)";
+            for (const f of flakes){
+                f.y += f.v * dt;
+                f.p += dt;
+                f.x += Math.sin(f.p) * 20 * dt;
+                if (f.y > h + f.r) Object.assign(f, make(), {
+                    y: -f.r
+                });
+                ctx.beginPath();
+                ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+                ctx.fill();
+                ctx.stroke();
+            }
+            frame = requestAnimationFrame(draw);
+        }
+        resize();
+        window.addEventListener("resize", resize);
+        frame = requestAnimationFrame(draw);
+        return ()=>{
+            cancelAnimationFrame(frame);
+            window.removeEventListener("resize", resize);
+        };
+    }, []);
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("canvas", {
+        ref: ref,
+        className: "snow",
+        "aria-hidden": "true"
+    }, void 0, false, {
+        fileName: "[project]/components/Snow.jsx",
+        lineNumber: 60,
+        columnNumber: 10
+    }, this);
+}
+}),"[project]/components/SpinWheel.jsx [app-ssr] (ecmascript)",((__turbopack_context__) => {
+
+
+__turbopack_context__.s([
+    "default",
+    ()=>SpinWheel
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react-jsx-dev-runtime.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$data$2f$card$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/data/card.js [app-ssr] (ecmascript)");
+(()=>{
+    const e = new Error("Cannot find module './giftStore'");
+    e.code = 'MODULE_NOT_FOUND';
+    throw e;
+})();
+var __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$sendLog$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/components/sendLog.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$sound$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/components/sound.js [app-ssr] (ecmascript)");
+;
+;
+;
+;
+;
+;
+const N = __TURBOPACK__imported__module__$5b$project$5d2f$data$2f$card$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["gifts"].length;
+const slice = 360 / N;
+const COLORS = [
+    "#c4161c",
+    "#14803a"
+];
+const DURATION = 6000;
+const easeOut = (t)=>1 - Math.pow(1 - t, 3); // cepat di awal, makin pelan sampai berhenti
+// titik pada lingkaran, 0 derajat = atas
+const point = (deg, r)=>{
+    const a = (deg - 90) * Math.PI / 180;
+    return [
+        100 + r * Math.cos(a),
+        100 + r * Math.sin(a)
+    ];
+};
+// slice mana yang sedang berada di bawah penunjuk
+const under = (a)=>Math.floor((-a % 360 + 360) % 360 / slice);
+function SpinWheel({ onPick, onWin }) {
+    const svg = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRef"])(null);
+    const items = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRef"])([]);
+    const raf = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRef"])(0);
+    const [state, setState] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"])("idle"); // idle | spinning | done
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useEffect"])(()=>()=>cancelAnimationFrame(raf.current), []);
+    function pulse(i) {
+        const el = items.current[i];
+        if (!el) return;
+        el.classList.remove("hit");
+        void el.getBoundingClientRect(); // restart animasi
+        el.classList.add("hit");
+    }
+    function spin() {
+        if (state !== "idle") return;
+        (0, __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$sound$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["unlock"])();
+        const winner = pickGift(); // hasil ditentukan di sini, wheel hanya mendarat di slice-nya
+        const i = __TURBOPACK__imported__module__$5b$project$5d2f$data$2f$card$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["gifts"].indexOf(winner);
+        const target = 360 * 6 - (i + 0.5) * slice + (Math.random() - 0.5) * slice * 0.7;
+        saveGift(winner);
+        (0, __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$sendLog$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["sendLog"])("spin", winner.id);
+        onPick(winner);
+        setState("spinning");
+        const finish = ()=>{
+            svg.current.style.transform = `rotate(${target}deg)`;
+            setState("done");
+            onWin(winner);
+        };
+        if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return finish();
+        const start = performance.now();
+        let last = under(0);
+        const frame = (now)=>{
+            const t = Math.min((now - start) / DURATION, 1);
+            const a = target * easeOut(t);
+            svg.current.style.transform = `rotate(${a}deg)`;
+            const idx = under(a);
+            if (idx !== last) {
+                last = idx;
+                (0, __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$sound$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["tick"])();
+                pulse(idx);
+            }
+            if (t < 1) raf.current = requestAnimationFrame(frame);
+            else finish();
+        };
+        raf.current = requestAnimationFrame(frame);
+    }
+    const size = Math.min(46, 2 * 60 * Math.sin(Math.PI / N) * 0.9);
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+        className: "panel wheel-box",
+        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+            className: "wheel",
+            onClick: spin,
+            disabled: state !== "idle",
+            "aria-label": "Putar wheel hadiah",
+            children: [
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                    className: "pointer"
+                }, void 0, false, {
+                    fileName: "[project]/components/SpinWheel.jsx",
+                    lineNumber: 86,
+                    columnNumber: 9
+                }, this),
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("svg", {
+                    ref: svg,
+                    viewBox: "0 0 200 200",
+                    children: [
+                        __TURBOPACK__imported__module__$5b$project$5d2f$data$2f$card$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["gifts"].map((g, i)=>{
+                            const [x1, y1] = point(i * slice, 90);
+                            const [x2, y2] = point((i + 1) * slice, 90);
+                            const mid = (i + 0.5) * slice;
+                            const [x, y] = point(mid, 60);
+                            return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("g", {
+                                children: [
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
+                                        d: `M100 100 L${x1} ${y1} A90 90 0 ${slice > 180 ? 1 : 0} 1 ${x2} ${y2}Z`,
+                                        fill: COLORS[i % 2],
+                                        stroke: "#fff",
+                                        strokeWidth: "1.2"
+                                    }, void 0, false, {
+                                        fileName: "[project]/components/SpinWheel.jsx",
+                                        lineNumber: 95,
+                                        columnNumber: 17
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("g", {
+                                        transform: `rotate(${mid} ${x} ${y})`,
+                                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("g", {
+                                            className: "gift-img",
+                                            ref: (el)=>items.current[i] = el,
+                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("image", {
+                                                href: g.image,
+                                                x: x - size / 2,
+                                                y: y - size / 2,
+                                                width: size,
+                                                height: size
+                                            }, void 0, false, {
+                                                fileName: "[project]/components/SpinWheel.jsx",
+                                                lineNumber: 103,
+                                                columnNumber: 21
+                                            }, this)
+                                        }, void 0, false, {
+                                            fileName: "[project]/components/SpinWheel.jsx",
+                                            lineNumber: 102,
+                                            columnNumber: 19
+                                        }, this)
+                                    }, void 0, false, {
+                                        fileName: "[project]/components/SpinWheel.jsx",
+                                        lineNumber: 101,
+                                        columnNumber: 17
+                                    }, this)
+                                ]
+                            }, g.id, true, {
+                                fileName: "[project]/components/SpinWheel.jsx",
+                                lineNumber: 94,
+                                columnNumber: 15
+                            }, this);
+                        }),
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("circle", {
+                            cx: "100",
+                            cy: "100",
+                            r: "95",
+                            fill: "none",
+                            stroke: "#fff",
+                            strokeWidth: "10"
+                        }, void 0, false, {
+                            fileName: "[project]/components/SpinWheel.jsx",
+                            lineNumber: 109,
+                            columnNumber: 11
+                        }, this),
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("circle", {
+                            cx: "100",
+                            cy: "100",
+                            r: "95",
+                            fill: "none",
+                            stroke: "#f2c51d",
+                            strokeWidth: "4",
+                            strokeLinecap: "round",
+                            strokeDasharray: "0.01 24.87"
+                        }, void 0, false, {
+                            fileName: "[project]/components/SpinWheel.jsx",
+                            lineNumber: 110,
+                            columnNumber: 11
+                        }, this)
+                    ]
+                }, void 0, true, {
+                    fileName: "[project]/components/SpinWheel.jsx",
+                    lineNumber: 87,
+                    columnNumber: 9
+                }, this),
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                    className: `hub ${state === "idle" ? "idle" : ""}`,
+                    children: state === "idle" ? "SPIN" : "★"
+                }, void 0, false, {
+                    fileName: "[project]/components/SpinWheel.jsx",
+                    lineNumber: 113,
+                    columnNumber: 9
+                }, this)
+            ]
+        }, void 0, true, {
+            fileName: "[project]/components/SpinWheel.jsx",
+            lineNumber: 80,
+            columnNumber: 7
+        }, this)
+    }, void 0, false, {
+        fileName: "[project]/components/SpinWheel.jsx",
+        lineNumber: 79,
+        columnNumber: 5
+    }, this);
+}
+}),"[project]/components/TypedMessage.jsx [app-ssr] (ecmascript)",((__turbopack_context__) => {
+
+
+__turbopack_context__.s([
+    "default",
+    ()=>TypedMessage
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react-jsx-dev-runtime.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)");
+;
+;
+function TypedMessage({ text, instant, onDone }) {
+    const chars = Array.from(text);
+    const [n, setN] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"])(instant ? chars.length : 0);
+    const done = n >= chars.length;
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useEffect"])(()=>{
+        if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+            setN(chars.length);
+            return;
+        }
+        const id = setInterval(()=>setN((v)=>Math.min(v + 1, chars.length)), 40);
+        return ()=>clearInterval(id);
+    }, [
+        chars.length
+    ]);
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useEffect"])(()=>{
+        if (done) onDone();
+    }, [
+        done
+    ]);
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+        className: "panel typed",
+        onClick: ()=>setN(chars.length),
+        children: [
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                className: "sr-only",
+                children: text
+            }, void 0, false, {
+                fileName: "[project]/components/TypedMessage.jsx",
+                lineNumber: 23,
+                columnNumber: 7
+            }, this),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                className: "ghost",
+                "aria-hidden": "true",
+                children: text
+            }, void 0, false, {
+                fileName: "[project]/components/TypedMessage.jsx",
+                lineNumber: 24,
+                columnNumber: 7
+            }, this),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                className: "live",
+                "aria-hidden": "true",
+                children: [
+                    chars.slice(0, n).join(""),
+                    !done && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("b", {
+                        className: "caret",
+                        children: "|"
+                    }, void 0, false, {
+                        fileName: "[project]/components/TypedMessage.jsx",
+                        lineNumber: 27,
+                        columnNumber: 19
+                    }, this)
+                ]
+            }, void 0, true, {
+                fileName: "[project]/components/TypedMessage.jsx",
+                lineNumber: 25,
+                columnNumber: 7
+            }, this)
+        ]
+    }, void 0, true, {
+        fileName: "[project]/components/TypedMessage.jsx",
+        lineNumber: 22,
+        columnNumber: 5
+    }, this);
+}
+}),"[project]/components/sendLog.js [app-ssr] (ecmascript)",((__turbopack_context__) => {
+
+
+__turbopack_context__.s([
+    "sendLog",
+    ()=>sendLog
+]);
+function sendLog(event, giftId) {
+    fetch("/api/log", {
+        method: "POST",
+        headers: {
+            "Content-Type": "application/json"
+        },
+        body: JSON.stringify({
+            event,
+            giftId
+        }),
+        keepalive: true
+    }).catch(()=>{}); // gagal pun tidak muncul apa-apa di layar
+}
+}),"[project]/components/sound.js [app-ssr] (ecmascript)",((__turbopack_context__) => {
+
+
+__turbopack_context__.s([
+    "chime",
+    ()=>chime,
+    "tick",
+    ()=>tick,
+    "unlock",
+    ()=>unlock
+]);
+let ctx;
+function audio() {
+    if ("TURBOPACK compile-time truthy", 1) return null;
+    //TURBOPACK unreachable
+    ;
+    const AC = undefined;
+}
+function unlock() {
+    const c = audio();
+    if (c && c.state === "suspended") c.resume();
+}
+function beep(freq, delay, dur, vol, type) {
+    const c = audio();
+    if (!c) return;
+    const t = c.currentTime + delay;
+    const osc = c.createOscillator();
+    const gain = c.createGain();
+    osc.type = type;
+    osc.frequency.setValueAtTime(freq, t);
+    gain.gain.setValueAtTime(0.0001, t);
+    gain.gain.exponentialRampToValueAtTime(vol, t + 0.005);
+    gain.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+    osc.connect(gain).connect(c.destination);
+    osc.start(t);
+    osc.stop(t + dur + 0.02);
+}
+const tick = ()=>beep(1300, 0, 0.05, 0.18, "triangle");
+const chime = ()=>[
+        784,
+        988,
+        1175,
+        1568
+    ].forEach((f, i)=>beep(f, i * 0.12, 0.6, 0.14, "sine"));
+}),"[project]/data/card.js [app-ssr] (ecmascript)",((__turbopack_context__) => {
+
+
+__turbopack_context__.s([
+    "card",
+    ()=>card,
+    "gifts",
+    ()=>gifts
+]);
+const name = "Jeny";
+const sender = "BNB";
+const card = {
+    name,
+    title: `Merry Christmas, ${name}`,
+    intro: "Ada kado kecil buat kamu.",
+    button: "Buka kadonya",
+    continueButton: "Lanjut baca kartunya",
+    openedText: "Hadiah kamu sudah terbuka.",
+    viewGiftButton: "Lihat hadiahmu",
+    heading: "Selamat Natal!",
+    spinButton: "Spin Hadiah",
+    winTitle: "Hadiah untukmu!",
+    winButton: "Simpan hadiah",
+    message: `Merry Christmas, ${name}. I just wanna wish you a really beautiful Christmas and a Happy New Year. Thank you for all the little things you do, for your presence, and for being someone I get to share my days with.\n\n I may not say it all the time, but I genuinely appreciate having you around. Semoga tahun ini dan tahun-tahun berikutnya selalu punya banyak alasan buat kamu tersenyum, ketawa, dan bahagia.\n\n Keep being you, keep chasing your dreams, and never forget how much you mean to me. Wishing you all the best.`,
+    from: `"${sender}"`
+};
+const gifts = [
+    {
+        id: "sushi",
+        name: "Makan Sushi",
+        image: "/assets/sushi.png",
+        chance: 2
+    },
+    {
+        id: "dior-lipstick",
+        name: "Dior Lipstick Christmas Edition 2026",
+        image: "/assets/dior-lipstick.png",
+        chance: 0.1
+    },
+    {
+        id: "case-phone",
+        name: "Case Phone",
+        image: "/assets/case-phone.png",
+        chance: 10
+    },
+    {
+        id: "hampers",
+        name: "Hampers Natal",
+        image: "/assets/hampers.png",
+        chance: 5
+    },
+    {
+        id: "robux",
+        name: "1000 Robux",
+        image: "/assets/robux.png",
+        chance: 5
+    },
+    {
+        id: "kecupan",
+        name: `Kecupan dari ${sender}`,
+        image: "/assets/kecupan.png",
+        chance: 10
+    }
+];
+}),"[project]/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react-jsx-dev-runtime.js [app-ssr] (ecmascript)",((__turbopack_context__, module, exports) => {
+
+
+module.exports = __turbopack_context__.r("[project]/node_modules/next/dist/server/route-modules/app-page/module.compiled.js [app-ssr] (ecmascript)").vendored['react-ssr'].ReactJsxDevRuntime;
+})];})()
+
+//# sourceMappingURL=_1h_5r_d540k_m._.js.map
